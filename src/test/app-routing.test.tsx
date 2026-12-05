@@ -14,4 +14,18 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it.each([
+    "business-websites",
+    "e-commerce",
+    "web-applications",
+    "automation",
+    "maintenance",
+    "deployment",
+  ])("opens %s as a standalone service detail", (slug) => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    const matches = router.matchRoutes(`/services/${slug}`);
+    expect(matches.at(-1)?.routeId).toBe("/services_/$slug");
+    expect(matches.some((match) => match.routeId === "/services")).toBe(false);
+  });
 });
