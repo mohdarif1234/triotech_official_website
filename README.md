@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Triotech Digital Showcase
 
 Implement exactly the screenshot and nothing else
@@ -22,3 +23,7 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+=======
+# triotech_official_website
+**Triotech** is an IT services and consulting company providing innovative technology solutions, software development, digital transformation, and business solutions to help organizations grow and succeed in the digital world.
+>>>>>>> 4a0be3f1c63f058229fe4798fb8100ad6b889c48
